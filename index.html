@@ -23,21 +23,21 @@
           <h1 class="logo">Rohit Sharma</h1>
         </a>
       </div>
-      <nav class="site-nav">
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
         <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Project</a></li>
-          <li><a href="#contact">Contact</a></li>
           <li>
             <a href="https://www.instagram.com/rooohittt69/" target="main">
-              <i class="fa fa-instagram icon"></i>
+              <i class="fa fa-instagram icon"></i> Instagram
             </a>
           </li>
           <li>
             <a href="https://github.com/rooohittt69">
-              <i class="fa fa-github icon"></i>
+              <i class="fa fa-github icon"></i> GitHub
             </a>
           </li>
         </ul>
@@ -177,6 +177,24 @@
       >
     </div>
     <script>
+      // Hamburger menu toggle
+      const menuToggle = document.getElementById('menuToggle');
+      const siteNav = document.getElementById('siteNav');
+
+      menuToggle.addEventListener('click', () => {
+        siteNav.classList.toggle('active');
+        menuToggle.classList.toggle('active');
+      });
+
+      // Close menu when a link is clicked
+      const navLinks = siteNav.querySelectorAll('a');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          siteNav.classList.remove('active');
+          menuToggle.classList.remove('active');
+        });
+      });
+
       const followBtn = document.getElementById("followBtn");
       const confirmBtn = document.getElementById("confirmBtn");
       const unlockSound = document.getElementById("unlockSound");
