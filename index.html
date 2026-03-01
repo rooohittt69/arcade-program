@@ -5,31 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Google Arcade program</title>
     <link rel="stylesheet" href="style.css" />
-         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet">
-
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-     <header style="height: 60px;">
-        <div class="name"><a href="https://rooohittt69.github.io/project-portfolio/"><h1>Rohit Sharma</h1></a></div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Project</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="https://www.instagram.com/rooohittt69/" target="main"><i class="fa fa-instagram" style="font-size:20px;"></i></a></li>
-                <li><a href="https://github.com/rooohittt69"><i class="fa fa-github" style="font-size:24px"></i></a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+      <div class="name">
+        <a href="https://rooohittt69.github.io/project-portfolio/">
+          <h1 class="logo">Rohit Sharma</h1>
+        </a>
+      </div>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a href="https://www.instagram.com/rooohittt69/" target="main">
+              <i class="fa fa-instagram icon"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/rooohittt69">
+              <i class="fa fa-github icon"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
     </header>
     <video id="bgVideo" autoplay muted loop playsinline>
-      <source src="1851190-uhd_3840_2160_25fps.mp4" type="video/mp4">
+      <source src="1851190-uhd_3840_2160_25fps.mp4" type="video/mp4" />
     </video>
-    <h1 style="text-align: center;background-color: rgb(114, 127, 242);height: 80px;justify-content: center;align-items: center;align-content: center;">Welcome to the Google Arcade program!</h1>
+    <h1 class="welcome-title">
+      Welcome to the Google Arcade program!
+    </h1>
     <br />
     <div class="main">
       This program is designed to help you learn and practice coding skills in a
@@ -66,7 +85,7 @@
       with a community of fellow coders. So, dive in and start coding today!
     </div>
     <br /><br />
-    <div class="program-link" style="text-align: center;">
+    <div class="program-link" style="text-align: center">
       Link to the program:
       <a href="https://go.cloudskillsboost.google/arcade" target="main"
         >Google Arcade</a
@@ -78,7 +97,7 @@
       goodies for your hard work.
     </div>
 
-    <br><br><br>
+    <br /><br /><br />
     <div id="followOverlay">
       <div class="glass-popup">
         <h2>Access Denied</h2>
@@ -101,7 +120,7 @@
 
     <br /><br />
     <h2 class="centered">Steps to be followed</h2>
-    <br>
+    <br />
     <div class="steps-container">
       <div class="steps">
         <p>
@@ -120,13 +139,16 @@
           4. Complete all the lab solution by the end of june month. Thereafter
           you will able to redeem your rewards.
           <br />
-          5. Link to youtube solutions: <a href="https://www.youtube.com/@drabhishek.5460" target="main">Solutions</a>
+          5. Link to youtube solutions:
+          <a href="https://www.youtube.com/@drabhishek.5460" target="main"
+            >Solutions</a
+          >
         </p>
       </div>
     </div>
     <br /><br />
     <div class="rewards">
-      <p style="text-align: center;">
+      <p style="text-align: center">
         Rewards for your hard work: <br />
         1. Google Cloud Arcade T-shirt <br />
         2. Google Cloud Arcade Stickers <br />
@@ -141,67 +163,69 @@
       </p>
     </div>
     <div class="warning-box">
-      <b>⚠️ Important Warning The use of automated scripts, bots, or any
-      unauthorized tools to complete tasks on Google Cloud Arcade may violate the
-      platform's terms of service and can result in strict actions, including
-      temporary suspension or permanent banning of your account. I do not promote,
-      encourage, or support the use of such scripts under any circumstances. Any
-      information provided is strictly for educational and awareness purposes
-      only, to help users understand how such systems work and the risks involved.
-      You are fully responsible for your own actions and any consequences that may
-      arise from misuse. Please follow official guidelines and platform policies
-      at all times.</b>
+      <b
+        >⚠️ Important Warning The use of automated scripts, bots, or any
+        unauthorized tools to complete tasks on Google Cloud Arcade may violate
+        the platform's terms of service and can result in strict actions,
+        including temporary suspension or permanent banning of your account. I
+        do not promote, encourage, or support the use of such scripts under any
+        circumstances. Any information provided is strictly for educational and
+        awareness purposes only, to help users understand how such systems work
+        and the risks involved. You are fully responsible for your own actions
+        and any consequences that may arise from misuse. Please follow official
+        guidelines and platform policies at all times.</b
+      >
     </div>
     <script>
-const followBtn = document.getElementById("followBtn");
-const confirmBtn = document.getElementById("confirmBtn");
-const unlockSound = document.getElementById("unlockSound");
+      const followBtn = document.getElementById("followBtn");
+      const confirmBtn = document.getElementById("confirmBtn");
+      const unlockSound = document.getElementById("unlockSound");
 
-let countdownInterval;
+      let countdownInterval;
 
-// When clicking Follow
-followBtn.addEventListener("click", function() {
-  localStorage.setItem("githubRedirected", "true");
-});
+      // When clicking Follow
+      followBtn.addEventListener("click", function () {
+        localStorage.setItem("githubRedirected", "true");
+      });
 
-// On page load
-window.onload = function() {
-  // Allow scrolling by default
-  document.body.style.overflow = "auto";
-  
-  if (localStorage.getItem("githubRedirected") === "true") {
-    startCountdown();
-  }
-};
+      // On page load
+      window.onload = function () {
+        // Allow scrolling by default
+        document.body.style.overflow = "auto";
 
-function startCountdown() {
-  // Disable scrolling while overlay is shown
-  document.body.style.overflow = "hidden";
-  
-  let timeLeft = 6;
-  confirmBtn.disabled = true;
-  confirmBtn.textContent = `Wait ${timeLeft}s...`;
+        if (localStorage.getItem("githubRedirected") === "true") {
+          startCountdown();
+        }
+      };
 
-  countdownInterval = setInterval(() => {
-    timeLeft--;
-    confirmBtn.textContent = `Wait ${timeLeft}s...`;
+      function startCountdown() {
+        // Disable scrolling while overlay is shown
+        document.body.style.overflow = "hidden";
 
-    if (timeLeft <= 0) {
-      clearInterval(countdownInterval);
-      confirmBtn.disabled = false;
-      confirmBtn.classList.add("active");
-      confirmBtn.textContent = "I Followed";
-    }
-  }, 1000);
-}
+        let timeLeft = 6;
+        confirmBtn.disabled = true;
+        confirmBtn.textContent = `Wait ${timeLeft}s...`;
 
-// When clicking I Followed
-confirmBtn.addEventListener("click", function() {
-  unlockSound.play();
-  document.getElementById("followOverlay").style.display = "none";
-  document.body.style.overflow = "auto"; // Re-enable scrolling
-  localStorage.removeItem("githubRedirected"); // reset for next visit
-});
-</script>
+        countdownInterval = setInterval(() => {
+          timeLeft--;
+          confirmBtn.textContent = `Wait ${timeLeft}s...`;
+
+          if (timeLeft <= 0) {
+            clearInterval(countdownInterval);
+            confirmBtn.disabled = false;
+            confirmBtn.classList.add("active");
+            confirmBtn.textContent = "I Followed";
+          }
+        }, 1000);
+      }
+
+      // When clicking I Followed
+      confirmBtn.addEventListener("click", function () {
+        unlockSound.play();
+        document.getElementById("followOverlay").style.display = "none";
+        document.body.style.overflow = "auto"; // Re-enable scrolling
+        localStorage.removeItem("githubRedirected"); // reset for next visit
+      });
+    </script>
   </body>
 </html>
